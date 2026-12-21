@@ -1,0 +1,16 @@
+# Gradle & Android Studio
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+*.keystore
+*.jks
+captures/
+.cxx/
+.externalNativeBuild/
+
+# macOS / OS files
+.DS_Store
+Thumbs.db
